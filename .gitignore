@@ -1,0 +1,8 @@
+# Test / build output
+*.test
+*.out
+*.exe
+coverage.out
+
+# Editor / OS
+.DS_Store
